@@ -45,9 +45,9 @@ Independent security research and responsible vulnerability disclosure across op
 
 | CVE ID | Project | Vulnerability | CVSS | Advisory |
 |---|---|---|---|---|
-| [CVE-2026-152129](https://www.cve.org/CVERecord?id=CVE-2026-152129) | ProjectSend | Account Takeover | High — 8.8 | [GHSA](https://github.com/advisories/GHSA-f32x-fgmp-q353) |
-| [CVE-2026-152128](https://www.cve.org/CVERecord?id=CVE-2026-152128) | django-helpdesk | Authorization Bypass | High — 8.1 | [GHSA](https://github.com/advisories/GHSA-jh3j-fh4x-98pj) |
-| — | ProjectSend | Improper Authorization | Medium — 4.3 | [GHSA](https://github.com/advisories/GHSA-whmp-p9hv-r7j7) |
+| [CVE-2026-152129](https://www.cve.org/CVERecord?id=CVE-2026-152129) | ProjectSend | Account Takeover | High — 8.8 | [GHSA](https://github.com/projectsend/projectsend/security/advisories/GHSA-f32x-fgmp-q353) |
+| [CVE-2026-152128](https://www.cve.org/CVERecord?id=CVE-2026-152128) | django-helpdesk | Authorization Bypass | High — 8.1 | [GHSA](https://github.com/projectsend/projectsend/security/advisories/GHSA-jh3j-fh4x-98pj) |
+| — | ProjectSend | Improper Authorization | Medium — 4.3 | [GHSA](https://github.com/projectsend/projectsend/security/advisories/GHSA-whmp-p9hv-r7j7) |
 
 ### Research Contributions
 
