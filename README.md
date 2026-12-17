@@ -62,6 +62,12 @@ Independent security research and responsible vulnerability disclosure across op
 
 ## 📂 Featured Security Project
 
+
+[![View Project](https://img.shields.io/badge/View_Project-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/noorkhalel/n8n-security-audit-hardening)
+
+[![View PDF Report](https://img.shields.io/badge/Portfolio_PDF-E53935?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://github.com/noorkhalel/n8n-security-audit-hardening/blob/main/reports/n8n-Security-Audit-Portfolio.pdf)
+
+
 ### n8n Security Audit & Hardening
 
 A practical security assessment and hardening engagement for a self-hosted n8n deployment within a simulated client laboratory.
